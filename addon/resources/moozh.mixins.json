@@ -1,0 +1,14 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "komarif.moozh.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "Jade",
+    "Breeding",
+    "CommandLabels"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
